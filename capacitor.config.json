@@ -1,0 +1,15 @@
+{
+  "appId": "com.wakemath.app",
+  "appName": "WakeMath",
+  "webDir": "www",
+  "backgroundColor": "#FFFFFF",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_wm",
+      "iconColor": "#3B9EE8"
+    },
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}
